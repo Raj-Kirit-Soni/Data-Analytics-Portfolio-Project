@@ -1,2 +1,1 @@
-# Data-Analytics-Portfolio-Project
-Data Analytics Portfolio Project
+#Hospital management system project in python with database
